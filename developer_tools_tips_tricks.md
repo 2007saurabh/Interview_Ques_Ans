@@ -38,7 +38,59 @@ A practical reference guide covering terminal workflows, Git power moves, browse
 
 ---
 
-## 2. Terminal & CLI Productivity
+## 2. Advanced Git: Interactive Rebase, Cherry-Pick & Reflog Recovery
+
+### Interactive Rebase (`git rebase -i`)
+Rewrite, squash, reorder, or clean up commit history before merging a feature branch into `main`:
+```bash
+git rebase -i HEAD~4
+```
+Inside the interactive editor, replace `pick` with one of the following actions:
+* `reword` (`r`): Keep the commit changes, but edit the commit message.
+* `squash` (`s`): Combine the commit into the previous commit and merge their messages.
+* `fixup` (`f`): Combine the commit into the previous commit and discard its message.
+* `drop` (`d`): Completely remove the commit from history.
+* `edit` (`e`): Pause rebasing at that commit to modify files or split it into multiple commits (`git commit --amend`, then `git rebase --continue`).
+
+> **Golden Rule:** Never rebase commits that have already been pushed to a shared public branch. If updating your own feature branch after a rebase, use `git push --force-with-lease` instead of `--force` so you never overwrite someone else's commits.
+
+### Cherry-Pick (`git cherry-pick`)
+Apply a specific commit from one branch onto your current branch without merging the entire branch—ideal for hotfixes:
+```bash
+# Apply a single commit onto the current branch
+git cherry-pick <commit-hash>
+
+# Apply a range of commits (exclusive of start-hash)
+git cherry-pick <start-hash>..<end-hash>
+
+# Stage the changes without automatically creating a commit
+git cherry-pick -n <commit-hash>
+```
+If a merge conflict occurs during cherry-picking, resolve the files, run `git add <file>`, and finish with `git cherry-pick --continue` (or cancel via `git cherry-pick --abort`).
+
+### Reflog Recovery (`git reflog`)
+Git records every movement of `HEAD` locally for ~30–90 days—even after a hard reset, deleted branch, or botched rebase:
+```bash
+# View chronological log of where HEAD has pointed
+git reflog
+
+# Example output:
+# a1b2c3d HEAD@{0}: reset: moving to HEAD~3
+# e4f5g6h HEAD@{1}: commit: Add JWT authentication middleware
+```
+* **Recover lost commits after `git reset --hard`:**
+  ```bash
+  git reset --hard HEAD@{1}
+  ```
+* **Restore an accidentally deleted branch:**
+  ```bash
+  git checkout -b recovered-branch <commit-hash-before-deletion>
+  ```
+* **Undo a messy rebase:** Find the `HEAD@{n}` entry right before `rebase (start)` in `git reflog` and run `git reset --hard HEAD@{n}`.
+
+---
+
+## 3. Terminal & CLI Productivity
 
 | Tool | Replaces | Why Use It |
 | :--- | :--- | :--- |
@@ -73,7 +125,7 @@ A practical reference guide covering terminal workflows, Git power moves, browse
 
 ---
 
-## 3. Browser DevTools Hidden Gems
+## 4. Browser DevTools Hidden Gems
 
 * **Command Menu (`Ctrl+Shift+P` / `Cmd+Shift+P`):** Works just like VS Code—type `screenshot` to capture a full-page or node-only screenshot, or `rendering` to emulate dark mode and reduced motion.
 * **Console Shortcuts:**
@@ -89,7 +141,7 @@ A practical reference guide covering terminal workflows, Git power moves, browse
 
 ---
 
-## 4. VS Code & Editor Efficiency
+## 5. VS Code & Editor Efficiency
 
 * **Multi-Cursor Editing:**
   * `Ctrl+D` (`Cmd+D` on Mac): Select the next occurrence of the current word.
@@ -104,7 +156,7 @@ A practical reference guide covering terminal workflows, Git power moves, browse
 
 ---
 
-## 5. Debugging & API Testing Habits
+## 6. Debugging & API Testing Habits
 
 1. **Rubber Duck Debugging:** Explain the problem out loud line-by-line; you will often spot faulty assumptions before finishing the explanation.
 2. **Binary Search Your Code:** When logs aren't clear, comment out or isolate half the pipeline to narrow down where state mutates unexpectedly.
