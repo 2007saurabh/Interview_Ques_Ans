@@ -20,7 +20,7 @@ A structured collection of curated interview questions, notes, and practical rev
 | :--- | :--- |
 | [HTML Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/html_interview_qa.pdf) | Semantic HTML, accessibility, forms, and DOM basics |
 | [CSS Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/css_interview_qa.pdf) | Layout, selectors, responsiveness, positioning, and styling patterns |
-| [JavaScript Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/javascript_interview_qa.pdf) | JavaScript fundamentals, closures, hoisting, prototypes, and core logic |
+| [JavaScript Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/javascript_interview_qa.pdf) | JavaScript fundamentals, closures, hoisting, prototypes, and core concepts |
 | [JS Snippet Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/js_code_snippet_qa.pdf) | Code-trace and output-based snippet interview practice |
 | [JavaScript Event Loop Notes](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/javascript_event_loop_notes.pdf) | Event loop, async execution, callbacks, promises, and microtask/macrotask queues |
 | [Frontend Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/frontend_interview_questions.pdf) | End-to-end frontend interview preparation |
@@ -33,7 +33,7 @@ A structured collection of curated interview questions, notes, and practical rev
 | :--- | :--- |
 | [Backend Interview Essentials](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/backend_interview_essentials.pdf) | Core backend concepts, REST APIs, authentication, and server architecture |
 | [Node.js Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/nodejs_interview_questions.pdf) | Node.js runtime, event-driven architecture, modules, streams, and async programming |
-| [GraphQL Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/GraphQL%20Interview%20Questions%20%26%20Answers.pdf) | GraphQL schema design, queries, mutations, resolvers, and API patterns |
+| [GraphQL Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/GraphQL%20Interview%20Questions%20%26%20Answers.pdf) | GraphQL schema design, queries, mutations, and APIs |
 
 ---
 
@@ -42,9 +42,9 @@ A structured collection of curated interview questions, notes, and practical rev
 | Resource | Focus Area |
 | :--- | :--- |
 | [DB & Architecture Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/db_architecture_placement_qa.pdf) | Database fundamentals, indexing, normalization, ACID, and placement questions |
-| [Latency, Throughput & Caching Q&A](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/latency_throughput_caching_interview_qa.pdf) | Performance metrics, caching strategies, CDNs, and bottleneck optimization |
-| [System Design Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/system_design_interview_qa.pdf) | Scalability, distributed systems, load balancing, networking, and design trade-offs |
-| [System Design Interview Questions (Part 2)](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/system_design_interview_qa%20(1).pdf) | Extended scalability concepts, distributed architecture, and system design scenarios |
+| [Latency, Throughput & Caching Q&A](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/latency_throughput_caching_interview_qa.pdf) | Performance metrics, caching strategies, CDNs, and bottlenecks |
+| [System Design Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/system_design_interview_qa.pdf) | Scalability, distributed systems, load balancing, networking, and design fundamentals |
+| [System Design Interview Questions (Part 2)](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/system_design_interview_qa%20(1).pdf) | Extended scalability concepts and distributed architecture |
 
 ---
 
@@ -54,6 +54,7 @@ A structured collection of curated interview questions, notes, and practical rev
 | :--- | :--- |
 | [Git Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/git_interview_questions.pdf) | Essential Git commands, branching strategies, and workflow scenarios |
 | [Git Interview Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/git_interview_answers.pdf) | Detailed explanations and solutions for Git interview questions |
+| [Developer Tools, Tips & Tricks](developer_tools_tips_tricks.md) | Git power moves, terminal workflows, browser DevTools, IDE shortcuts, and debugging habits |
 
 ---
 
@@ -61,7 +62,7 @@ A structured collection of curated interview questions, notes, and practical rev
 
 | Resource | Focus Area |
 | :--- | :--- |
-| [Machine Learning Sample Practice Set B](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/Machine%20Learning%20Sample%20Practice%20Set%20B%20-%20Comprehensive%20Exam%20Solutions.pdf) | ML practice set, model evaluation, and comprehensive solution walkthroughs |
+| [Machine Learning Sample Practice Set B](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/Machine%20Learning%20Sample%20Practice%20Set%20B%20-%20Comprehensive%20Exam%20Solutions.pdf) | Comprehensive machine learning practice and exam solutions |
 
 ---
 
