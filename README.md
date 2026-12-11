@@ -3,6 +3,7 @@
 A structured collection of curated interview questions, notes, and practical revision guides covering Core Java, Frontend, Backend, Databases, System Design, Git, and Machine Learning.
 
 ---
+---
 
 ## ☕ Core Java & Multithreading
 
@@ -12,6 +13,7 @@ A structured collection of curated interview questions, notes, and practical rev
 | [Java Collections Framework Q&A](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/collections_framework_qa.pdf) | List, Set, Map implementations, internal working, and time complexities |
 | [Java Multithreading Interview Q&A](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/Java_Multithreading_Interview_QA.pdf) | Concurrency, threads, synchronization, locks, and executor frameworks |
 
+---
 ---
 
 ## 🎨 Frontend Development
@@ -25,6 +27,7 @@ A structured collection of curated interview questions, notes, and practical rev
 | [JavaScript Event Loop Notes](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/javascript_event_loop_notes.pdf) | Event loop, async execution, callbacks, promises, and microtask/macrotask queues |
 | [Frontend Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/frontend_interview_questions.pdf) | End-to-end frontend interview preparation |
 
+---
 ---
 
 ## ⚙️ Backend & API Development
