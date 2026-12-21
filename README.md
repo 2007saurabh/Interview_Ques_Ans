@@ -25,6 +25,7 @@ A structured collection of curated interview questions, notes, and practical rev
 | [JavaScript Interview Questions & Answers](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/javascript_interview_qa.pdf) | JavaScript fundamentals, closures, hoisting, prototypes, and core concepts |
 | [JS Snippet Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/js_code_snippet_qa.pdf) | Code-trace and output-based snippet interview practice |
 | [JavaScript Event Loop Notes](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/javascript_event_loop_notes.pdf) | Event loop, async execution, callbacks, promises, and microtask/macrotask queues |
+| [React Practice Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/React_Practice_ques.pdf) | React.js hooks, components, props, JSX, state, effects, and practical coding answers |
 | [Frontend Interview Questions](https://github.com/2007saurabh/Interview_Ques_Ans/blob/main/frontend_interview_questions.pdf) | End-to-end frontend interview preparation |
 
 ---
